@@ -1,3 +1,5 @@
+
+
 # Visual Representation Learning with Self-Supervised Attention for _Low-Label_ _High-Data_ Regime
 Created by [Prarthana Bhattacharyya](https://ca.linkedin.com/in/prarthana-bhattacharyya-44582a79).
 
@@ -34,7 +36,7 @@ Self-supervision has shown outstanding results for natural language processing, 
 ```bash
 cd dino/
 ```
-```python
+```bash
 python -m torch.distributed.launch --nproc_per_node=4 main_dino.py --arch vit_small --data_path /path/to/imagenet/train --output_dir /path/to/saving_dir
 ```
 - For mini-ImageNet pretraining, we use the classes listed in: ```ssl-vit-fewshot/data/ImageNetSSLTrainingSplit_mini.txt```
